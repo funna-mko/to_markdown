@@ -1,0 +1,43 @@
+# Optional dependencies for enhanced functionality
+# Install with: pip install -r requirements/optional.txt
+
+# ===== ADVANCED IMAGE PROCESSING =====
+opencv-python==4.8.1.78   # Computer vision for advanced image analysis
+scikit-image==0.21.0      # Image processing algorithms
+numpy==1.25.2             # Numerical computing (required by above)
+scipy==1.11.3             # Scientific computing for image transforms
+
+# ===== ENHANCED OCR CAPABILITIES =====
+easyocr==1.7.0            # Alternative OCR engine with better accuracy
+paddleocr==2.7.0.3        # PaddlePaddle-based OCR for Asian languages
+tesseract==0.1.3          # Direct Tesseract bindings
+
+# ===== MACHINE LEARNING FOR DOCUMENT ANALYSIS =====
+torch==2.1.0              # PyTorch for deep learning models
+torchvision==0.16.0       # Computer vision models and transforms
+transformers==4.35.0      # Hugging Face transformers for NLP
+
+# ===== ADVANCED FILE FORMAT SUPPORT =====
+xlsxwriter==3.1.9         # Enhanced Excel file writing
+lxml==4.9.3               # Fast XML processing
+beautifulsoup4==4.12.2    # HTML/XML parsing for web documents
+markdown==3.5.1           # Markdown processing and extensions
+
+# ===== PERFORMANCE MONITORING =====
+psutil==5.9.6             # System and process monitoring
+memory-profiler==0.61.0   # Memory usage profiling
+line-profiler==4.1.1      # Line-by-line performance profiling
+
+# ===== CLOUD AND REMOTE ACCESS =====
+boto3==1.29.7             # AWS SDK for S3/CloudFront integration
+google-cloud-storage==2.10.0  # Google Cloud Storage access
+azure-storage-blob==12.19.0    # Azure Blob Storage access
+
+# ===== ADVANCED CLI FEATURES =====
+rich==13.6.0              # Rich text and beautiful formatting for CLI
+colorama==0.4.6           # Cross-platform colored terminal text
+tabulate==0.9.0           # Pretty-print tabular data
+
+# ===== DATABASE SUPPORT =====
+sqlalchemy==2.0.23        # SQL toolkit and ORM
+sqlite3                   # Built-in SQLite support (metadata storage)

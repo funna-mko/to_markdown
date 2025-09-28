@@ -1,0 +1,3 @@
+# Document to Markdown Converter - Main Requirements
+# This file includes base dependencies for production use
+-r requirements/base.txt

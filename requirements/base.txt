@@ -1,0 +1,28 @@
+# Base dependencies for document to markdown converter
+# Production-ready package versions with security and stability focus
+
+# ===== DOCUMENT PROCESSING LIBRARIES =====
+# Microsoft Office document parsing
+python-docx==0.8.11  # Word document (.docx) processing
+openpyxl==3.1.2      # Excel document (.xlsx) processing with charts/formulas
+python-pptx==0.6.21  # PowerPoint (.pptx) presentation processing
+PyPDF2==3.0.1        # PDF document processing and text extraction
+
+# ===== COMMAND LINE INTERFACE =====
+click==8.1.7          # Modern CLI framework with decorators and validation
+
+# ===== OPTICAL CHARACTER RECOGNITION =====
+pytesseract==0.3.10   # Python wrapper for Tesseract OCR engine
+Pillow==10.0.1        # Image processing library for OCR preprocessing
+
+# ===== CONFIGURATION AND DATA =====
+PyYAML==6.0.1         # YAML configuration file parsing
+requests==2.31.0      # HTTP client for downloading remote documents
+dataclasses-json==0.6.1  # JSON serialization for dataclasses
+
+# ===== TYPE SYSTEM SUPPORT =====
+typing-extensions==4.8.0  # Extended type hints for Python 3.11+
+
+# ===== PERFORMANCE AND UTILITIES =====
+tqdm==4.66.1          # Progress bars for long-running operations
+chardet==5.2.0        # Character encoding detection for text files

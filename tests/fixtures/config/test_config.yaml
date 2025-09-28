@@ -1,0 +1,95 @@
+# Test Configuration
+
+# Parser settings for testing
+parser:
+  word:
+    extract_images: true
+    preserve_formatting: true
+    table_extraction_mode: "advanced"
+    extract_headers_footers: true
+    
+  excel:
+    extract_formulas: true
+    include_sheet_names: true
+    convert_charts: true
+    max_sheets: 10
+    
+  powerpoint:
+    extract_speaker_notes: true
+    include_slide_numbers: true
+    convert_animations: false
+    image_quality: "medium"
+    
+  pdf:
+    use_ocr: true
+    ocr_language: "en"
+    extract_text_layers: true
+    image_dpi: 300
+
+# Generator settings for testing
+generator:
+  markdown:
+    format: "github_flavored"
+    include_front_matter: true
+    wrap_long_lines: true
+    max_line_length: 80
+    use_reference_links: false
+    preserve_whitespace: false
+    
+  output:
+    directory: "./test_output"
+    filename_pattern: "{basename}.md"
+    overwrite_existing: true
+    create_subdirectories: true
+
+# Validation settings for testing
+validation:
+  file_size_limit: 50MB
+  allowed_extensions:
+    - ".docx"
+    - ".xlsx"
+    - ".pptx"
+    - ".pdf"
+    - ".txt"
+  
+  security:
+    scan_for_macros: true
+    block_executable_content: true
+    quarantine_suspicious_files: false
+
+# Quality settings for testing
+quality:
+  minimum_score: 0.7
+  check_completeness: true
+  check_formatting: true
+  check_structure: true
+  
+  metrics:
+    text_extraction: 0.9
+    format_preservation: 0.8
+    structure_accuracy: 0.85
+
+# Logging settings for testing
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file_output: true
+  console_output: true
+  max_file_size: "10MB"
+  backup_count: 3
+
+# Performance settings for testing
+performance:
+  max_concurrent_jobs: 2
+  timeout_seconds: 300
+  memory_limit: "512MB"
+  temp_directory: "./temp"
+  cleanup_temp_files: true
+
+# Test-specific settings
+test:
+  fixtures_directory: "./tests/fixtures"
+  output_directory: "./tests/output"
+  cleanup_after_tests: true
+  compare_outputs: true
+  generate_reports: true

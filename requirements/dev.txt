@@ -1,0 +1,36 @@
+-r base.txt
+
+# ===== TESTING FRAMEWORK =====
+pytest==7.4.3         # Modern testing framework with fixtures
+pytest-cov==4.1.0     # Coverage reporting for pytest
+pytest-mock==3.12.0   # Mock object library for pytest
+pytest-asyncio==0.21.1 # Async testing support
+pytest-xdist==3.3.1   # Parallel test execution
+
+# ===== CODE QUALITY AND FORMATTING =====
+black==23.9.1         # Opinionated code formatter
+flake8==6.1.0         # Linting tool (pycodestyle + pyflakes + McCabe)
+mypy==1.6.1           # Static type checker
+isort==5.12.0         # Import statement organizer
+
+# ===== SECURITY AND LINTING EXTENSIONS =====
+bandit==1.7.5         # Security vulnerability scanner
+flake8-docstrings==1.7.0  # Docstring style checker
+flake8-bugbear==23.9.16   # Additional bug-finding linting rules
+pylint==3.0.2         # Comprehensive code analysis
+
+# ===== DOCUMENTATION =====
+sphinx==7.2.6         # Documentation generator
+sphinx-rtd-theme==1.3.0  # Read the Docs theme for Sphinx
+sphinx-click==5.0.1   # Document Click CLI commands
+myst-parser==2.0.0    # Markdown support for Sphinx
+
+# ===== DEVELOPMENT UTILITIES =====
+watchdog==3.0.0       # File system monitoring for auto-reload
+twine==4.0.2          # PyPI package publishing tool
+build==1.0.3          # PEP 517 build tool
+pre-commit==3.5.0     # Git hook management
+
+# ===== PERFORMANCE PROFILING =====
+memory-profiler==0.61.0  # Memory usage profiling
+py-spy==0.3.14        # Sampling profiler for Python programs

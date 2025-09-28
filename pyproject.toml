@@ -1,0 +1,187 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel", "setuptools-scm"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "document-to-markdown"
+version = "0.1.0"
+authors = [
+    {name = "spec-kit development team", email = "team@spec-kit.dev"},
+]
+maintainers = [
+    {name = "spec-kit team", email = "maintainers@spec-kit.dev"},
+]
+description = "CLI tool for converting Office documents to Markdown with visual element preservation"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Information Technology",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Office/Business :: Office Suites",
+    "Topic :: Text Processing :: Markup",
+    "Topic :: Text Processing :: Markup :: Markdown",
+    "Topic :: Utilities",
+    "Topic :: Documentation",
+    "Topic :: Software Development :: Documentation",
+    "Topic :: System :: Archiving :: Conversion",
+    "Natural Language :: English",
+    "Natural Language :: Japanese",
+    "Environment :: Console",
+]
+keywords = [
+    "document", "markdown", "converter", "office", "word", "excel",
+    "powerpoint", "pdf", "cli", "ocr", "mermaid", "diagrams",
+    "conversion", "automation", "productivity", "documentation"
+]
+dependencies = [
+    "python-docx==0.8.11",
+    "openpyxl==3.1.2",
+    "python-pptx==0.6.21",
+    "PyPDF2==3.0.1",
+    "click==8.1.7",
+    "pytesseract==0.3.10",
+    "Pillow==10.0.1",
+    "PyYAML==6.0.1",
+    "requests==2.31.0",
+    "dataclasses-json==0.6.1",
+    "typing-extensions==4.8.0",
+    "tqdm==4.66.1",
+    "chardet==5.2.0",
+]
+dynamic = ["entry-points"]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==7.4.3",
+    "pytest-cov==4.1.0",
+    "pytest-mock==3.12.0",
+    "pytest-asyncio==0.21.1",
+    "black==23.9.1",
+    "flake8==6.1.0",
+    "mypy==1.6.1",
+    "isort==5.12.0",
+    "sphinx==7.2.6",
+    "sphinx-rtd-theme==1.3.0",
+    "watchdog==3.0.0",
+    "twine==4.0.2",
+    "build==1.0.3",
+]
+optional = [
+    "opencv-python==4.8.1.78",
+    "scikit-image==0.21.0",
+    "scipy==1.11.3",
+    "numpy==1.25.2",
+    "easyocr==1.7.0",
+    "psutil==5.9.6",
+    "memory-profiler==0.61.0",
+    "xlsxwriter==3.1.9",
+    "lxml==4.9.3",
+]
+
+[project.urls]
+Homepage = "https://github.com/spec-kit/document-to-markdown"
+Documentation = "https://document-to-markdown.readthedocs.io/"
+Repository = "https://github.com/spec-kit/document-to-markdown.git"
+"Bug Reports" = "https://github.com/spec-kit/document-to-markdown/issues"
+
+[project.scripts]
+doc2md = "cli.main:main"
+document-to-markdown = "cli.main:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.black]
+line-length = 88
+target-version = ['py311']
+include = '\.pyi?$'
+extend-exclude = '''
+/(
+  # directories
+  \.eggs
+  | \.git
+  | \.hg
+  | \.mypy_cache
+  | \.tox
+  | \.venv
+  | build
+  | dist
+)/
+'''
+
+[tool.isort]
+profile = "black"
+multi_line_output = 3
+line_length = 88
+include_trailing_comma = true
+force_grid_wrap = 0
+use_parentheses = true
+ensure_newline_before_comments = true
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+check_untyped_defs = true
+disallow_untyped_decorators = true
+no_implicit_optional = true
+warn_redundant_casts = true
+warn_unused_ignores = true
+warn_no_return = true
+warn_unreachable = true
+strict_equality = true
+
+[tool.pytest.ini_options]
+minversion = "6.0"
+addopts = "-ra -q --strict-markers --strict-config"
+testpaths = ["tests"]
+python_files = ["test_*.py", "*_test.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+markers = [
+    "slow: marks tests as slow (deselect with '-m \"not slow\"')",
+    "integration: marks tests as integration tests",
+    "contract: marks tests as contract tests",
+    "unit: marks tests as unit tests",
+    "performance: marks tests as performance tests",
+]
+
+[tool.coverage.run]
+source = ["src"]
+omit = [
+    "*/tests/*",
+    "*/test_*",
+    "setup.py",
+]
+
+[tool.coverage.report]
+exclude_lines = [
+    "pragma: no cover",
+    "def __repr__",
+    "if self.debug:",
+    "if settings.DEBUG",
+    "raise AssertionError",
+    "raise NotImplementedError",
+    "if 0:",
+    "if __name__ == .__main__.:",
+    "class .*\\bProtocol\\):",
+    "@(abc\\.)?abstractmethod",
+]

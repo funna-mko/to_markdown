@@ -1,0 +1,79 @@
+{
+    "parser": {
+        "word": {
+            "extract_images": true,
+            "preserve_formatting": true,
+            "table_extraction_mode": "basic",
+            "extract_headers_footers": false
+        },
+        "excel": {
+            "extract_formulas": false,
+            "include_sheet_names": true,
+            "convert_charts": false,
+            "max_sheets": 5
+        },
+        "powerpoint": {
+            "extract_speaker_notes": false,
+            "include_slide_numbers": true,
+            "convert_animations": false,
+            "image_quality": "low"
+        },
+        "pdf": {
+            "use_ocr": false,
+            "ocr_language": "en",
+            "extract_text_layers": true,
+            "image_dpi": 150
+        }
+    },
+    "generator": {
+        "markdown": {
+            "format": "standard",
+            "include_front_matter": false,
+            "wrap_long_lines": false,
+            "max_line_length": 120,
+            "use_reference_links": true,
+            "preserve_whitespace": true
+        },
+        "output": {
+            "directory": "./minimal_output",
+            "filename_pattern": "{basename}_minimal.md",
+            "overwrite_existing": false,
+            "create_subdirectories": false
+        }
+    },
+    "validation": {
+        "file_size_limit": "10MB",
+        "allowed_extensions": [".docx", ".txt"],
+        "security": {
+            "scan_for_macros": false,
+            "block_executable_content": false,
+            "quarantine_suspicious_files": false
+        }
+    },
+    "quality": {
+        "minimum_score": 0.5,
+        "check_completeness": false,
+        "check_formatting": false,
+        "check_structure": false,
+        "metrics": {
+            "text_extraction": 0.6,
+            "format_preservation": 0.5,
+            "structure_accuracy": 0.5
+        }
+    },
+    "logging": {
+        "level": "ERROR",
+        "format": "%(levelname)s - %(message)s",
+        "file_output": false,
+        "console_output": true,
+        "max_file_size": "1MB",
+        "backup_count": 1
+    },
+    "performance": {
+        "max_concurrent_jobs": 1,
+        "timeout_seconds": 60,
+        "memory_limit": "128MB",
+        "temp_directory": "./temp_minimal",
+        "cleanup_temp_files": true
+    }
+}

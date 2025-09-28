@@ -1,50 +1,65 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+SYNC IMPACT REPORT: Constitution v1.0.0 (Initial Creation)
+- Version change: TEMPLATE → 1.0.0
+- Created principles: 
+  * I. Library-First Architecture
+  * II. CLI Interface Contract
+  * III. Test-First Development (NON-NEGOTIABLE)
+  * IV. Performance & Reliability
+  * V. Documentation & Simplicity
+- Added sections: Quality Standards, Development Workflow
+- Templates requiring updates: All files - initial constitution creation
+- Follow-up TODOs: None
+-->
+
+# To Markdown Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Library-First Architecture
+Every feature MUST be built as a standalone, reusable library before being integrated.
+Libraries MUST be self-contained, independently testable, and clearly documented.
+No organizational-only libraries - each library MUST solve a specific technical problem.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. CLI Interface Contract
+Every library MUST expose its functionality through a command-line interface.
+Text I/O protocol: stdin/args → stdout, errors → stderr. All tools MUST support both
+JSON and human-readable output formats for interoperability and automation.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Test-First Development (NON-NEGOTIABLE)
+TDD is mandatory: Tests MUST be written and approved before implementation begins.
+Red-Green-Refactor cycle MUST be strictly enforced. All features MUST have failing
+tests before any code is written to make them pass.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Performance & Reliability
+Tools MUST handle large inputs efficiently (>1MB files without performance degradation).
+Error handling MUST be comprehensive with clear error messages and exit codes.
+All operations MUST be deterministic and produce consistent output.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Documentation & Simplicity
+Code MUST be self-documenting through clear naming and structure.
+Features MUST start simple and grow only when needed (YAGNI principle).
+Public APIs MUST be documented with examples and edge cases covered.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Quality Standards
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+All code MUST pass automated linting and formatting checks.
+Test coverage MUST be maintained at minimum 90% for all library code.
+Breaking changes MUST follow semantic versioning (MAJOR.MINOR.PATCH).
+All dependencies MUST be minimal and justified.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Development Workflow
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+All changes MUST go through the spec-driven development process:
+spec.md → plan.md → tasks.md → implementation.
+Code reviews MUST verify compliance with all constitutional principles.
+No feature MUST be merged without complete test coverage.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other development practices and policies.
+All pull requests and code reviews MUST verify compliance with these principles.
+Complexity deviations MUST be justified and documented in the plan.md.
+Amendments require team consensus, documentation, and migration plan.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-09-22 | **Last Amended**: 2025-09-22

@@ -1,0 +1,164 @@
+# Sample Complex Document
+
+This is a complex test document with advanced formatting features.
+
+## Executive Summary
+
+This document demonstrates complex document structures including tables, charts, images, and advanced formatting that challenge the conversion system.
+
+## Table of Contents
+
+1. [Data Analysis](#data-analysis)
+2. [Charts and Graphs](#charts-and-graphs)
+3. [Complex Tables](#complex-tables)
+4. [Mixed Content](#mixed-content)
+
+## Data Analysis
+
+### Financial Summary
+
+The following table shows quarterly financial data:
+
+| Quarter | Revenue | Expenses | Profit | Growth % |
+|---------|---------|----------|--------|----------|
+| Q1 2024 | $125,000 | $95,000 | $30,000 | 12.5% |
+| Q2 2024 | $142,000 | $98,000 | $44,000 | 13.6% |
+| Q3 2024 | $156,000 | $102,000 | $54,000 | 9.9% |
+| Q4 2024 | $178,000 | $108,000 | $70,000 | 14.1% |
+
+### Performance Metrics
+
+Key performance indicators include:
+
+- **Customer Satisfaction**: 95.2%
+- **Product Quality Score**: 4.8/5.0
+- **Market Share Growth**: +2.3%
+- **Employee Retention**: 87.4%
+
+## Charts and Graphs
+
+[CHART: Quarterly Revenue Trend - Line chart showing increasing revenue trend]
+
+[CHART: Expense Breakdown - Pie chart showing expense categories:
+- Personnel: 45%
+- Operations: 25% 
+- Marketing: 15%
+- R&D: 10%
+- Other: 5%]
+
+## Complex Tables
+
+### Multi-level Headers
+
+| Region | Product Line | Q1 Sales | Q2 Sales | Q3 Sales | Q4 Sales | Total |
+|--------|--------------|----------|----------|----------|----------|-------|
+| **North America** | Software | $45,000 | $52,000 | $58,000 | $65,000 | $220,000 |
+|        | Hardware | $23,000 | $25,000 | $28,000 | $32,000 | $108,000 |
+|        | Services | $12,000 | $15,000 | $18,000 | $22,000 | $67,000 |
+| **Europe** | Software | $38,000 | $42,000 | $46,000 | $51,000 | $177,000 |
+|        | Hardware | $19,000 | $21,000 | $24,000 | $27,000 | $91,000 |
+|        | Services | $9,000 | $11,000 | $13,000 | $16,000 | $49,000 |
+| **Asia Pacific** | Software | $28,000 | $33,000 | $39,000 | $45,000 | $145,000 |
+|        | Hardware | $15,000 | $18,000 | $21,000 | $25,000 | $79,000 |
+|        | Services | $6,000 | $8,000 | $10,000 | $13,000 | $37,000 |
+
+### Merged Cells and Complex Layout
+
+| Category | Subcategory | Jan | Feb | Mar | Q1 Total | Apr | May | Jun | Q2 Total |
+|----------|-------------|-----|-----|-----|----------|-----|-----|-----|----------|
+| **Revenue** | Product Sales | 50K | 55K | 60K | 165K | 62K | 68K | 72K | 202K |
+|          | Service Revenue | 20K | 22K | 25K | 67K | 28K | 30K | 32K | 90K |
+|          | **Total Revenue** | **70K** | **77K** | **85K** | **232K** | **90K** | **98K** | **104K** | **292K** |
+
+## Mixed Content
+
+### Formatted Text Examples
+
+This section contains various text formatting:
+
+1. **Bold important information**
+2. *Italicized emphasis*
+3. ~~Strikethrough text~~
+4. `Inline code elements`
+5. [Hyperlinks to external resources](https://example.com)
+6. Subscript: H₂O and Superscript: E=mc²
+
+### Code Blocks with Syntax Highlighting
+
+Python example:
+```python
+class DocumentConverter:
+    def __init__(self, input_format, output_format):
+        self.input_format = input_format
+        self.output_format = output_format
+    
+    def convert(self, source_file, destination_file):
+        """Convert document from input format to output format"""
+        try:
+            # Parse source document
+            content = self.parse_document(source_file)
+            
+            # Apply conversion rules
+            converted_content = self.apply_conversion_rules(content)
+            
+            # Generate output
+            self.generate_output(converted_content, destination_file)
+            
+            return True
+        except Exception as e:
+            logging.error(f"Conversion failed: {e}")
+            return False
+```
+
+SQL example:
+```sql
+SELECT 
+    r.region_name,
+    p.product_name,
+    SUM(s.sales_amount) as total_sales,
+    AVG(s.sales_amount) as avg_sales,
+    COUNT(*) as transaction_count
+FROM sales s
+JOIN products p ON s.product_id = p.product_id
+JOIN regions r ON s.region_id = r.region_id
+WHERE s.sale_date BETWEEN '2024-01-01' AND '2024-12-31'
+GROUP BY r.region_name, p.product_name
+ORDER BY total_sales DESC;
+```
+
+### Special Characters and Symbols
+
+Mathematical expressions: α, β, γ, δ, π, Σ, ∫, ∞, ≤, ≥, ≠, ±
+
+Currency symbols: $, €, ¥, £, ₹
+
+Special punctuation: ", ", ', ', –, —, …, ©, ®, ™
+
+### Image Placeholders
+
+[IMAGE: Company Logo - 200x100px]
+
+[IMAGE: Product Screenshot - 800x600px with caption: "Main application interface showing dashboard and navigation"]
+
+[IMAGE: Chart - Bar chart showing monthly sales comparison between 2023 and 2024]
+
+## Footnotes and References
+
+This document includes various footnotes¹ and references² for comprehensive testing.
+
+¹ First footnote with additional context information
+² Second footnote referencing external sources
+
+## Conclusion
+
+This complex document tests the conversion system's ability to handle:
+
+- Multi-level tables with merged cells
+- Various text formatting options
+- Code blocks with syntax highlighting
+- Special characters and symbols
+- Image placeholders and captions
+- Footnotes and references
+- Mixed content structures
+
+The conversion system should preserve as much formatting and structure as possible while generating clean, readable Markdown output.

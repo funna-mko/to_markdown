@@ -1,0 +1,48 @@
+[flake8]
+# Maximum line length
+max-line-length = 88
+
+# Extend default ignore list
+extend-ignore = 
+    # E203: whitespace before ':' (conflicts with black)
+    E203,
+    # W503: line break before binary operator (conflicts with black)
+    W503,
+    # E501: line too long (handled by black)
+    E501
+
+# Exclude patterns
+exclude = 
+    .git,
+    __pycache__,
+    .venv,
+    venv,
+    build,
+    dist,
+    *.egg-info,
+    .pytest_cache,
+    .mypy_cache,
+    .coverage
+
+# Enable specific error codes
+select = 
+    E,  # pycodestyle errors
+    W,  # pycodestyle warnings
+    F,  # pyflakes
+    C,  # mccabe complexity
+
+# McCabe complexity
+max-complexity = 10
+
+# Per-file ignores
+per-file-ignores =
+    # Tests can have longer lines and more complexity
+    tests/*:E501,C901
+    # __init__.py files can have unused imports
+    __init__.py:F401
+    # Setup files can have additional imports
+    setup.py:F401
+
+# Count errors and warnings
+count = True
+statistics = True
